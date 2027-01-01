@@ -1,7 +1,7 @@
 # Base images are pinned by tag AND digest (multi-arch index digests, valid for linux/amd64 and
 # linux/arm64). Dependabot (.github/dependabot.yml, "docker") proposes bumps for both.
 # ---- frontend build -------------------------------------------------------
-FROM node:22.23.3-slim@sha256:43ac6c60b8f89723f746e8a92ce91abd5017e627ce1ddfe4238355d3a30b772c AS web
+FROM node:22.24.0-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e AS web
 WORKDIR /web
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci --no-audit --no-fund
